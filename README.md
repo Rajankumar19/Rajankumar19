@@ -74,7 +74,7 @@ I'm open to **full-time, internship, and remote opportunities**.
 ## 📫 Connect With Me
 
 🔗 [LinkedIn](https://www.linkedin.com/in/rajan-kumar224)
-📧 2424rajankumar@gmail.com
+📧 oliverjain829@gmail.com
 
 ---
 
