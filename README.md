@@ -1,81 +1,111 @@
 # Hi, I'm Rajan Kumar 👋
 
-### Aspiring Data Analyst | SQL · Excel · Power BI · Python
+### Data Analyst | SQL · Power BI · Excel · Python
 
-I enjoy working with data to understand what is happening, find patterns, and turn those findings into useful business insights. I'm currently building hands-on projects in data analytics while strengthening my SQL, Power BI, Excel, and Python skills.
+I build data analytics projects that turn raw data into **business insights and actionable recommendations**. My work focuses on customer analytics, operational performance, revenue analysis, data validation, and business problem solving.
 
----
-
-## 🛠️ Skills
-
-| Tool | What I Use It For |
-|------|-------------------|
-| **SQL** | Joins, CTEs, subqueries, window functions, aggregations, business analysis |
-| **Excel** | Data cleaning, analysis, PivotTables, dashboards |
-| **Power BI** | Data modeling, DAX, Power Query, interactive dashboards |
-| **Python** | Currently learning Pandas and Python for data analysis |
+I’m currently seeking **entry-level Data Analyst / Business Analyst opportunities** where I can apply SQL, Power BI and Excel to real-world business problems.
 
 ---
 
-## 📊 Featured Projects
+## 🧰 Core Skills
 
-### 📱 PhonePe Transaction Analytics
-
-Power BI project analyzing 300K+ PhonePe-style transactions across Money Transfer, Loans, Insurance, and Recharge & Bills.
-
-**Focus:** Transaction volume vs. transaction value, payment performance, failure reasons, and monthly trends.
-
-➡️ [View Project](https://github.com/Rajankumar19/Phonepe-Transaction-Analytics)
-
----
-
-### 🛒 Amazon Sales Analysis
-
-Excel and Power BI project exploring sales performance across product categories, fulfilment methods, cancellations, delivery partners, and regions.
-
-➡️ [View Project](https://github.com/Rajankumar19/Amazon-Dashboard-)
+| Skill | Experience |
+|---|---|
+| **SQL / MySQL** | Joins, CTEs, subqueries, window functions, aggregations, ranking, business analysis |
+| **Power BI** | Data modeling, DAX, Power Query, KPI design, interactive dashboards, data storytelling |
+| **Excel** | Data cleaning, validation, PivotTables, analysis and reporting |
+| **Python** | Fundamentals and Pandas for data analysis — currently developing |
+| **Business Analysis** | Customer retention, churn, revenue analysis, operational analysis, recommendations |
 
 ---
 
-### 🏥 Gurugram Hospital Analytics
+## ⭐ Featured Projects
 
-Data analysis project covering hospital admissions, billing, insurance, diagnoses, length of stay, and patient feedback.
+### 🍽️ Zomato Customer Churn & Business Performance Analysis
 
-➡️ [View Project](https://github.com/Rajankumar19/Gurugram-Hospital-Dashboard)
+**SQL · MySQL · Power BI · DAX · Excel**
 
----
+End-to-end food-delivery analytics case study using **10,000 orders across 3,000 customers and 9 relational tables**.
 
-### 🗃️ Retail Sales SQL Analysis
+**Business problem:** Identify customer retention gaps, revenue drivers and operational performance issues.
 
-MySQL project focused on answering business questions using SQL, including aggregations, CTEs, subqueries, joins, and window functions.
+**Key findings:**
+- **60.4%** of registered customers classified as churned
+- Approximately **17.1%** average month-over-month customer retention
+- **2.3× higher AOV** among Pro vs. Regular members
+- Delivery reliability varies by distance and weather conditions
 
-➡️ [View Project](https://github.com/Rajankumar19/retail-sales-sql-analysis)
-
----
-
-## 📚 Currently Learning
-
-- Advanced SQL
-- Python for Data Analysis
-- Pandas
-- Business Analytics
-- Data Storytelling
+➡️ **[View Zomato Project](https://github.com/Rajankumar19/Zomato-Customer-Churn-Analysis)**
 
 ---
 
-## 🎯 What I'm Looking For
+### 🚕 Uber Ride Analysis
 
-I'm currently looking for **entry-level Data Analyst and Business Analyst opportunities** where I can work with real-world data, solve business problems, and continue growing as an analyst.
+**SQL · MySQL · Power BI · Excel**
 
-I'm open to **full-time, internship, and remote opportunities**.
+Operational analysis of **10,000 ride-booking records** focused on booking conversion, cancellations, vehicle performance, revenue and pickup-location performance.
+
+**Key findings:**
+- **62.3%** of bookings were successful
+- Driver cancellations represented **18.1%** of all bookings
+- **12.5%** of bookings were incomplete
+- Analysis identifies cancellation and operational areas for improvement
+
+➡️ **[View Uber Project](https://github.com/Rajankumar19/uber-ride-analysis)**
 
 ---
 
-## 📫 Connect With Me
+### 🛒 Retail Sales SQL Analysis
+
+**MySQL · SQL**
+
+SQL-focused commercial analysis of **2,000 retail transactions**, including data cleaning, validation, revenue analysis, customer behavior, time-of-day performance and gross-profit analysis.
+
+**Focus:**
+- Category revenue and profitability
+- Customer spending
+- Monthly sales trends
+- Time-of-day transaction patterns
+- Data-quality validation
+
+➡️ **[View Retail SQL Project](https://github.com/Rajankumar19/retail-sales-sql-analysis)**
+
+---
+
+## 📈 What I Bring
+
+- **Problem-first analysis:** Start with the business question before choosing the analysis.
+- **Data quality:** Validate data and relationships before interpreting results.
+- **SQL depth:** Comfortable moving from basic aggregation to CTEs and window functions.
+- **Business thinking:** Translate findings into practical recommendations rather than stopping at charts.
+- **Data storytelling:** Build dashboards that answer specific business questions.
+
+---
+
+## 📚 Currently Developing
+
+- Advanced SQL and analytical problem solving
+- Python / Pandas for data analysis
+- Business analytics and root-cause analysis
+- Data storytelling and interview communication
+
+---
+
+## 🎯 Open To
+
+**Entry-level Data Analyst · Business Analyst · BI Analyst · Data Analytics Internships**
+
+Open to **full-time, internship and remote opportunities**.
+
+---
+
+## 📫 Connect
 
 🔗 [LinkedIn](https://www.linkedin.com/in/rajan-kumar224)
-📧 oliverjain829@gmail.com
+
+📧 **oliverjain829@gmail.com**
 
 ---
 
-*Always learning. Always building.*
+*Turning data into decisions.*
